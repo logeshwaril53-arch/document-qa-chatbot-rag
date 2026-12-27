@@ -2,7 +2,7 @@
 
 > PRACTICE RUN: these answers came from the offline stand-in, which is not an AI. Set LLM_PROVIDER to a real model and run again before you report anything.
 
-Run on 2026-12-28 00:14 with offline:practice-stand-in. Index: 25 chunks (blocks, about 80 words), tfidf, top 4, MIN_SCORE 0.02.
+Run on 2026-12-28 00:54 with offline:practice-stand-in. Index: 25 chunks (blocks, about 80 words), tfidf, top 4, MIN_SCORE 0.02.
 
 | Check | Result |
 |---|---|
