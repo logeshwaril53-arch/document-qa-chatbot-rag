@@ -1,0 +1,11 @@
+id,question,covered,expected_answer,expected_section
+Q1,What is the minimum attendance required to sit the end-semester exam?,yes,Students need at least 75% attendance in each subject.,3
+Q2,How much does a replacement ID card cost?,yes,A replacement card costs ?250 and is ready in 3 working days.,2
+Q3,What are the library opening hours on weekdays?,yes,The Central Library is open from 8:00 am to 10:00 pm on weekdays.,6
+Q4,What is the hostel gate closing time?,yes,The hostel gate closes at 10:00 pm. Students returning later must inform the warden in advance through the portal.,7
+Q5,How many devices can each student connect to campus Wi-Fi at the same time?,yes,Each student can connect up to 3 devices.,10
+Q6,What is the annual hostel fee?,yes,"The annual hostel fee is ?54,000, due by 30 June.",4
+Q7,"How many books can undergraduate students borrow at a time, and for how many days?",yes,Undergraduate students can borrow up to 4 books for 14 days. Books can be renewed once online if nobody else has reserved them.,6
+Q8,What are the faculty phone numbers?,no,The handbook does not cover faculty phone numbers. Ask the Student Help Desk at extension 2101.,
+Q9,What are the admission cut-off marks for Computer Science?,no,The handbook does not cover admission cut-off marks. Ask the Student Help Desk at extension 2101.,
+Q10,What are the campus bus routes and timings?,no,The handbook does not cover campus bus routes. Ask the Student Help Desk at extension 2101.,
