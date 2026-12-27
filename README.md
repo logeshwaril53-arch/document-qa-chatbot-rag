@@ -101,4 +101,3 @@ Current configuration: offline practice stand-in with TF-IDF retrieval. The prac
 - `questions.csv`: Test questions and expected answers.
 - `results/answers.md`: Test answer report.
 - `results/answers.csv`: Test results in CSV format.
-- `chatbot-record.xlsx`: Workbook for manual evaluation and scoring.
