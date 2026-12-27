@@ -45,11 +45,10 @@ python -m streamlit run app.py
 | Q9 | What are the Computer Science admission cut-off marks? | No | I don't know; contact Help Desk, extension 2101. | Not covered |
 | Q10 | What are the campus bus routes and timings? | No | I don't know; contact Help Desk, extension 2101. | Not covered |
 **Automated test results:**
-- 8 of 8 covered questions retrieved their expected sections.
-- 8 of 8 covered questions named their expected sections.
-- 8 of 8 covered questions received an answer.
-- 2 of 2 uncovered questions were correctly refused.
-
+- 7 of 7 covered questions retrieved their expected sections.
+- 7 of 7 covered questions named their expected sections.
+- 7 of 7 covered questions received an answer.
+- 3 of 3 uncovered questions were correctly refused.
 Individual correctness and groundedness scores require manual review using the scoring workbook. The automated checks do not prove that every answer is factually correct.
 
 ## What went wrong, and what I changed
