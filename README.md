@@ -7,7 +7,6 @@ A document question-answering chatbot for the fictional Riverbend Student Help H
 ```bash
 pip install -r requirements.txt
 python -m unittest discover -s tests -v
-copy .env.example .env
 python build_index.py
 python ask.py "How much does a replacement ID card cost?"
 python run_questions.py
