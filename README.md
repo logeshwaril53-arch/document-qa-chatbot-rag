@@ -93,6 +93,7 @@ Current configuration: offline practice stand-in with TF-IDF retrieval. The prac
 ## Files
 
 - `rag/`: Retrieval, chunking, embeddings, indexing and bot logic.
+- `aikit/`: Local support library for model configuration, offline mode and environment handling.
 - `build_index.py`: Builds the handbook index.
 - `ask.py`: Asks a question from the terminal.
 - `run_questions.py`: Runs the 10 test questions.
