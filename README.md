@@ -41,10 +41,9 @@ python -m streamlit run app.py
 | Q5 | Maximum campus Wi-Fi devices? | Yes | Up to 3 devices. | 10 |
 | Q6 | Annual hostel fee? | Yes | ₹54,000 per year. | 4 |
 | Q7 | Undergraduate library borrowing limit? | Yes | 4 books for 14 days. | 6 |
-| Q8 | Minimum members for a new club? | Yes | 15 students and one faculty adviser. | 11 |
-| Q9 | Computer Science admission cut-off marks? | No | I don't know; contact Help Desk, extension 2101. | Not covered |
-| Q10 | Campus bus routes and timings? | No | I don't know; contact Help Desk, extension 2101. | Not covered |
-
+| Q8 | What are the faculty phone numbers? | No | I don't know; contact Help Desk, extension 2101. | Not covered |
+| Q9 | What are the Computer Science admission cut-off marks? | No | I don't know; contact Help Desk, extension 2101. | Not covered |
+| Q10 | What are the campus bus routes and timings? | No | I don't know; contact Help Desk, extension 2101. | Not covered |
 **Automated test results:**
 - 8 of 8 covered questions retrieved their expected sections.
 - 8 of 8 covered questions named their expected sections.
